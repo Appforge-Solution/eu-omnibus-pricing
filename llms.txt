@@ -1,0 +1,19 @@
+# @appforge-solution/eu-omnibus-pricing
+
+> Zero-dependency TypeScript/ESM library implementing EU Directive (EU) 2019/2161 (Omnibus) Article 6a 30-day prior-price calculations, progressive/deepened sale freezing, and storefront discount display validation.
+
+## Install
+
+- Library: `npm install @appforge-solution/eu-omnibus-pricing`
+- Agent Skill: `npx skills add Appforge-Solution/eu-omnibus-pricing`
+
+## Exports (`src/index.ts`)
+
+- `calculateOmnibusPriorPrice(history, evaluatedAt, options?)` -> `PriorPriceResult` (`priorPriceMinor`, `currency`, `windowStart`, `evaluatedAt`, `progressiveFreezeApplied`, `entriesEvaluated`)
+- `evaluateDiscountCompliance({ currentGrossMinor, currency, history, evaluatedAt, activeCampaignId?, options? })` -> `DiscountEvaluation` (`canAnnounceReduction`, `currentGrossMinor`, `priorPriceMinor`, `savingMinor`, `discountPercent`, `currency`, `reasons`, `progressiveFreezeApplied`)
+- `assertCompliantDisplay(evaluation, { showsStruckPrice, shownPriorPriceMinor?, shownDiscountPercent? })` -> `{ valid, violations }`
+
+## Links
+
+- Source: https://github.com/Appforge-Solution/eu-omnibus-pricing
+- Maintainer: AppForge Solution Kft. (https://appforge.hu)
