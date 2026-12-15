@@ -1,0 +1,51 @@
+{
+  "name": "@appforge-solution/eu-omnibus-pricing",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/ESM library implementing EU Directive 2019/2161 (Omnibus) Article 6a 30-day lowest prior price calculation, stepped/deepened sale reference freezing, and discount display compliance.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "skills/",
+    "llms.txt",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "eu-omnibus",
+    "omnibus-directive",
+    "2019-2161",
+    "prior-price",
+    "ecommerce",
+    "pricing",
+    "gvh",
+    "compliance",
+    "typescript"
+  ],
+  "author": "AppForge Solution Kft. <balint@appforge.hu>",
+  "license": "MIT",
+  "homepage": "https://github.com/Appforge-Solution/eu-omnibus-pricing#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Appforge-Solution/eu-omnibus-pricing.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
