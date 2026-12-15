@@ -151,6 +151,12 @@ test("assertCompliantDisplay catches non-compliant struck prices and inflated pe
     true,
   );
 
+  const missingPrior = assertCompliantDisplay(evalResult, {
+    showsStruckPrice: true,
+  });
+  assert.equal(missingPrior.valid, false);
+  assert.deepEqual(missingPrior.violations, ["missing_shown_prior_price"]);
+
   const bad = assertCompliantDisplay(evalResult, {
     showsStruckPrice: true,
     shownPriorPriceMinor: 12000,

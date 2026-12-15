@@ -404,7 +404,11 @@ export function assertCompliantDisplay(
 
   if (
     displayed.showsStruckPrice &&
-    displayed.shownPriorPriceMinor !== undefined &&
+    (displayed.shownPriorPriceMinor === undefined || displayed.shownPriorPriceMinor === null)
+  ) {
+    violations.push("missing_shown_prior_price");
+  } else if (
+    displayed.showsStruckPrice &&
     displayed.shownPriorPriceMinor !== evaluation.priorPriceMinor
   ) {
     violations.push("shown_prior_price_differs_from_30d_lowest");

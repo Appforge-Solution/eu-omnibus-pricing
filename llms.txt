@@ -1,6 +1,6 @@
 # @appforge-solution/eu-omnibus-pricing
 
-> Zero-dependency TypeScript/ESM library implementing EU Directive (EU) 2019/2161 (Omnibus) Article 6a 30-day prior-price calculations, progressive/deepened sale freezing, and storefront discount display validation.
+> Zero-dependency TypeScript/ESM library implementing Article 6a of Directive 98/6/EC (inserted by EU Omnibus Directive (EU) 2019/2161): 30-day lowest prior-price calculation, opt-in progressive/deepened sale freezing (EC Guidance 2021/C 526/02 §4.3), and storefront discount display validation.
 
 ## Install
 
@@ -16,4 +16,4 @@
 ## Links
 
 - Source: https://github.com/Appforge-Solution/eu-omnibus-pricing
-- Maintainer: AppForge Solution Kft. (https://appforge.hu)
+- Maintainer: [AppForge Solution Kft.](https://appforge.hu)

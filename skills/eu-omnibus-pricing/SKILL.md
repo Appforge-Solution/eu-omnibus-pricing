@@ -1,6 +1,6 @@
 ---
 name: eu-omnibus-pricing
-description: Implement EU Directive 2019/2161 (Omnibus) Article 6a 30-day lowest prior price calculations, uninterrupted progressive/deepened sale reference freezing, and storefront discount display validation in TypeScript or JavaScript e-commerce apps.
+description: Implement Article 6a of Directive 98/6/EC (inserted by EU Omnibus Directive (EU) 2019/2161) 30-day lowest prior price calculations, opt-in uninterrupted progressive/deepened sale reference freezing, and storefront discount display validation in TypeScript or JavaScript e-commerce apps.
 ---
 
 # EU Omnibus Pricing Compliance Skill
