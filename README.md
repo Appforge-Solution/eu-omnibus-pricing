@@ -11,9 +11,20 @@ Calculates the legally required **30-day lowest prior price**, supports opt-in *
 
 ## Install
 
+Works today, straight from GitHub (the package builds itself on install):
+
 ```bash
-npm install @appforge-solution/eu-omnibus-pricing
+npm install github:Appforge-Solution/eu-omnibus-pricing
 ```
+
+Or from source:
+
+```bash
+git clone https://github.com/Appforge-Solution/eu-omnibus-pricing.git
+cd eu-omnibus-pricing && npm ci && npm run build
+```
+
+> The npm registry package `@appforge-solution/eu-omnibus-pricing` is not published yet. Once it is, `npm install @appforge-solution/eu-omnibus-pricing` will work too. Either way the import path is the same: `@appforge-solution/eu-omnibus-pricing`.
 
 Install the companion AI Agent Skill (`skills.sh`, Codex, Claude Code):
 

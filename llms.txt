@@ -4,7 +4,9 @@
 
 ## Install
 
-- Library: `npm install @appforge-solution/eu-omnibus-pricing`
+- Library (works today, from GitHub): `npm install github:Appforge-Solution/eu-omnibus-pricing`
+- From source: `git clone https://github.com/Appforge-Solution/eu-omnibus-pricing.git && cd eu-omnibus-pricing && npm ci && npm run build`
+- npm registry (once published; not on npm yet): `npm install @appforge-solution/eu-omnibus-pricing`
 - Agent Skill: `npx skills add Appforge-Solution/eu-omnibus-pricing`
 
 ## Exports (`src/index.ts`)

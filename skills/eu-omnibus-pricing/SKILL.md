@@ -19,7 +19,10 @@ Use this skill when building or auditing e-commerce discount badges, struck-thro
 ## Quick Integration
 
 ```bash
-npm install @appforge-solution/eu-omnibus-pricing
+# Works today (builds on install):
+npm install github:Appforge-Solution/eu-omnibus-pricing
+# Once published to the npm registry:
+# npm install @appforge-solution/eu-omnibus-pricing
 ```
 
 ```ts
